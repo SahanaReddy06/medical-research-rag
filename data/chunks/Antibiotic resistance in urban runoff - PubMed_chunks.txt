@@ -1,0 +1,32 @@
+
+--- CHUNK 1 ---
+An official website of the United States government
+Here's how you know 
+Save citation to file
+Format:
+Summary (text)
+Create file Cancel
+R eview  . 2019 Jun 1:667:64-76. doi: 10.1016/j.scitotenv.2019.02.183.
+Epub 2019 Feb 13.
+Antibiotic resistance in urban runoff
+Ayad Almakki, Estelle Jumas-Bilak, Hélène Marchandin, Patricia Licznar-Fajardo
+AffiliationsPMID: 30826682 DOI: 10.1016/j.scitotenv.2019.02.183
+Copyright © 2019 Elsevier B.V. All rights reserved.
+PubMed Disclaimer
+full text links
+Sci Total Environ
+ 1  2  3  4 
+Abstract
+--- CHUNK 2 ---
+Aquatic ecosystems subjected to anthropogenic pressures are places of rapid evolution of microbialcommunities and likely hotspots for selection and emergence of antibiotic resistant bacteria. In urbansettings, water quality and the risk of infection are generally assessed in sewers and in effluents ofwastewater treatment plants. Physical and chemical parameters as well as the presence of antibiotics,antibiotic-resistant bacteria and genes of resistance are driven by urban activities, with adverse effectson aquatic ecosystems. In this paper we review the environmental pressures exerted on bacterialcommunities in urban runoff waters and discuss the impact of these settings on antibiotic resistance.Considering the worrisome epidemiology of infectious diseases and estimated mortality due
+--- CHUNK 3 ---
+the impact of these settings on antibiotic resistance.Considering the worrisome epidemiology of infectious diseases and estimated mortality due toantimicrobial resistance in the coming decades, there is an urgent need to identify all environmentalreservoirs of resistant bacteria and resistance genes to complete our knowledge of theepidemiological cycle and of the dynamics of urban antibiotic resistance.
+--- CHUNK 4 ---
+Keywords: Anthropic pressures; Antibiotic resistance; Resistome; Urban runoff.
+LinkOut - more resources
+Full Text Sources
+Elsevier Science
+Medical
+MedlinePlus Health Information
+12/18/25, 6:57 PM Antibiotic resistance in urban runoff - PubMed
+https://pubmed.ncbi.nlm.nih.gov/30826682/ 1/1

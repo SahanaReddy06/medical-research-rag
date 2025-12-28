@@ -1,0 +1,31 @@
+
+--- CHUNK 1 ---
+An official website of the United States government
+Here's how you know 
+Save citation to file
+Format:
+Summary (text)
+Create file Cancel
+R eview  . 2023;29(5):356-364. doi: 10.2174/1381612829666221219093450.
+Antibiotic Resistance and Microbiota Response
+Luigi Santacroce, Marina Di Domenico, Monica Montagnani, Emilio Jirillo
+AffiliationsPMID: 36537602 DOI: 10.2174/1381612829666221219093450
+Copyright© Bentham Science Publishers; For any queries, please email at epub@benthamscience.net.
+PubMed Disclaimer
+full text links
+Curr Pharm Des
+ 1  2  3  1 
+Abstract
+--- CHUNK 2 ---
+Use of antibiotics has dramatically eradicated bacterial infections in humans and animals. However,antibiotic overdose and abuse are responsible for the emergence of so-called multi-drug resistantbacteria. Gut microbiota deserves many functions in the host, and among them, integrity of epithelialbarrier and enhancement of protective immune responses are included. There is evidence thatantibiotic treatment decreases the diversity of gut microbiota species, also provoking metabolicchanges, increased susceptibility to colonization and decrease of antimicrobial peptide secretion,leading to antibiotic resistance. In this review, the major mechanisms involved in antibiotic resistancewill be illustrated. However, novel findings on the potential use of alternative treatments to overcomeantibiotic
+--- CHUNK 3 ---
+involved in antibiotic resistancewill be illustrated. However, novel findings on the potential use of alternative treatments to overcomeantibiotic resistance will be elucidated. In this regard, special emphasis will be placed on microcins,prebiotics, probiotics and postbiotics, as well as phage therapy and fecal microbial transplantation.
+--- CHUNK 4 ---
+Keywords: Antibiotics; antibiotic resistance; gut immunity; gut microbiota; multi-drug resistantbacteria; probiotics.
+LinkOut - more resources
+Full Text Sources
+Bentham Science Publishers Ltd.Ingenta plc
+Medical
+ClinicalTrials.gov
+12/18/25, 6:56 PM Antibiotic Resistance and Microbiota Response - PubMed
+https://pubmed.ncbi.nlm.nih.gov/36537602/ 1/1

@@ -1,0 +1,38 @@
+
+--- CHUNK 1 ---
+An official website of the United States government
+Here's how you know 
+Save citation to file
+Format:
+Summary (text)
+Create file Cancel
+R eview  . 2019 Sep 21;24(19):3430. doi: 10.3390/molecules24193430.
+Comparison of Antibiotic Resistance Mechanisms inAntibiotic-Producing and Pathogenic Bacteria
+Hiroshi Ogawara
+AffiliationsPMID: 31546630 PMCID: PMC6804068 DOI: 10.3390/molecules24193430
+PubMed Disclaimer
+full text links
+Molecules
+ 1  2 
+Abstract
+--- CHUNK 2 ---
+Antibiotic resistance poses a tremendous threat to human health. To overcome this problem, it isessential to know the mechanism of antibiotic resistance in antibiotic-producing and pathogenicbacteria. This paper deals with this problem from four points of view. First, the antibiotic resistancegenes in producers are discussed related to their biosynthesis. Most resistance genes are presentwithin the biosynthetic gene clusters, but some genes such as paromomycin acetyltransferases arelocated far outside the gene cluster. Second, when the antibiotic resistance genes in pathogens arecompared with those in the producers, resistance mechanisms have dependency on antibiotic classes,and, in addition, new types of resistance mechanisms such as Eis aminoglycoside acetyltransferaseand self-sacrifice
+--- CHUNK 3 ---
+dependency on antibiotic classes,and, in addition, new types of resistance mechanisms such as Eis aminoglycoside acetyltransferaseand self-sacrifice proteins in enediyne antibiotics emerge in pathogens. Third, the relationships of theresistance genes between producers and pathogens are reevaluated at their amino acid sequence aswell as nucleotide sequence levels. Pathogenic bacteria possess other resistance mechanisms thanthose in antibiotic producers. In addition, resistance mechanisms are little different between earlystage of antibiotic use and the present time, e.g., β-lactam resistance in Staphylococcus aureus. Lastly,guanine + cytosine (GC) barrier in gene transfer to pathogenic bacteria is considered. Now, theresistance genes constitute resistome composed of complicated mixture
+--- CHUNK 4 ---
+(GC) barrier in gene transfer to pathogenic bacteria is considered. Now, theresistance genes constitute resistome composed of complicated mixture from divergentenvironments.
+--- CHUNK 5 ---
+Keywords: antibiotic producer; antibiotic resistance; bacterium; pathogenic bacteria; self-resistance.
+LinkOut - more resources
+Full Text Sources
+Europe PubMed CentralMDPIPubMed Central
+Medical
+12/18/25, 6:55 PM Comparison of Antibiotic Resistance Mechanisms in Antibiotic-Producing and Pathogenic Bacteria - PubMed
+https://pubmed.ncbi.nlm.nih.gov/31546630/ 1/2
+MedlinePlus Health Information
+Molecular Biology Databases
+BacDive
+Miscellaneous
+NCI CPTAC Assay Portal
+12/18/25, 6:55 PM Comparison of Antibiotic Resistance Mechanisms in Antibiotic-Producing and Pathogenic Bacteria - PubMed
+https://pubmed.ncbi.nlm.nih.gov/31546630/ 2/2

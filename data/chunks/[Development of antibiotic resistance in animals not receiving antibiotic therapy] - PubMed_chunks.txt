@@ -1,0 +1,30 @@
+
+--- CHUNK 1 ---
+An official website of the United States government
+Here's how you know 
+Save citation to file
+Format:
+Summary (text)
+Create file Cancel
+R eview  . 2024 Mar 29;346(S1):9-12. doi: 10.5802/crbiol.116.
+[Development of antibiotic resistance in animals notreceiving antibiotic therapy]
+[Article in French]Jean-Yves Madec
+PMID: 37655931 DOI: 10.5802/crbiol.116
+Free article
+PubMed Disclaimer
+full text links
+C R Biol
+Abstract in English, French
+--- CHUNK 2 ---
+The fight against antibiotic resistance in the animal sector over the last ten years in France (Ecoantibioplans) has largely focused on reducing the veterinary use of antibiotics. However, antibiotic resistancein an animal is not necessarily due to antibiotic therapy, but can also result from the transmission ofresistant bacteria or resistance plasmids. Several examples illustrate the importance of thistransmission of antibiotic resistance in the animal world, which are detailed in this communication.Like in human medicine, this nosocomial transmission can be observed in veterinary care institutions,as well as in animal husbandry. It also explains the presence of antibiotic resistance on the surface offoodstuffs, which by definition are not treated with antibiotics. At the international
+--- CHUNK 3 ---
+the presence of antibiotic resistance on the surface offoodstuffs, which by definition are not treated with antibiotics. At the international level, countriesthat are very virtuous in their use of veterinary antibiotics can display high levels of antibioticresistance through the importation of carrier animals. Finally, the presence of antibiotic resistance inwildlife is likewise explained by contamination and not by antibiotic treatment. All these situationsdemonstrate that, in addition to paying attention to antibiotic prescription, an equally important facetof the fight against antibiotic resistance is to control the transmission routes of resistant bacteria.
+--- CHUNK 4 ---
+Keywords: Animaux; Antibiorésistance; Clones; Plasmides; Transmission.
+Related information
+MedGen
+LinkOut - more resources
+Full Text Sources
+Centre Mersenne
+12/18/25, 6:59 PM [Development of antibiotic resistance in animals not receiving antibiotic therapy] - PubMed
+https://pubmed.ncbi.nlm.nih.gov/37655931/ 1/1
